@@ -1,0 +1,7 @@
+{
+  "name": "DaoXin (道心) - Tao Te Ching Learning",
+  "description": "A Zen-inspired application for learning and reciting the Tao Te Ching. Features systematic review plans, recitation modes, and AI-powered interpretation and speech.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
